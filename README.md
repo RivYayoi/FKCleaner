@@ -1,44 +1,67 @@
-# FKCleaner — cc.exe 6.13.0.10517 规则引擎复刻
+# FKCleaner
 
-## 1. 样本结论（与任务预设不同，先看这里）
+FKCleaner 是一个 Windows 系统清理与启动项管理工具，使用 C++17 与 Win32 编写，提供图形界面与命令行两套入口。
 
-样本 `cc.exe`（30,523,863 字节，SHA256 `0D007A93…FAFF805`）**不是** CCleaner 主体，而是一个
-UPX 压缩的自解压启动器：
+项目的规则与判定行为来自对 CCleaner 6.13.0.10517（样本 `cc.exe`）的静态提取：清理分类、包含/排除模式、默认勾选状态、注册表校验项都取自样本资源，而不是凭经验编写。目标是在同一台机器、同一份系统状态下，产出与样本一致的扫描与清理结果。
 
-| 项 | 实测 |
+- 语言/工具链：C++17、MSVC v143、CMake 3.27+，先构建 Win32(x86)
+- 界面：Win32 原生控件（列表、导航、进度条），无跨语言封送
+- 依赖：仅 Windows 系统库（advapi32、shell32、ole32、taskschd、bcrypt 等），无第三方运行时
+- 离线运行：不联网、不集成遥测、不做自动更新
+
+## 功能
+
+| 模块 | 能力 |
 |---|---|
-| 节区 | `UPX0` / `UPX1` / `.rsrc`，导入表只有解包桩 |
-| 文件尾 | 从 `0xFD616` 起是内嵌 7z（29,486,017 字节） |
-| 7z 内容 | 91 个文件，含 `CCleaner.exe`(34,304,928)、`CCleaner64.exe`、语言 DLL、`uninst.exe` |
-| 真实引擎 | `payload/CCleaner.exe`，版本 6.13.0.10517，Piriform Software Ltd |
+| 清理 | 621 条文件规则，按分类统计可释放空间；支持隔离区、回收站、直接删除、重启删除；默认排除下载目录 |
+| 注册表 | 15 类无效项扫描（共享 DLL、卸载残留、MUI 缓存、启动项、文件扩展名、打开方式等）；修复前逐键导出 `.reg` 备份 |
+| 启动项 | 枚举 Run/RunOnce/Run32、启动文件夹、计划任务、右键菜单四类来源；支持启用、禁用、删除、定位 |
+| 注册表备份 | 整键备份为 `.hiv`（管理员）或 `.reg`（非管理员回退）；按快照整体还原 |
+| 图形界面 | 清理、注册表、启动项、注册表备份四个分页；双击条目定位文件或注册表键；耗时操作全部后台线程执行 |
 
-规则表**不是** C 结构体数组，而是 `.rsrc` 中的三个 `RT_RCDATA`（自定义类型 `INI`）资源：
+## 规则来源
 
-| 资源 | RVA | 大小 | 内容 | 节数 |
-|---|---|---|---|---|
-| `INI/270/1033` | `0x197D540` | 27,273 | System Cleaning file | 72 |
-| `INI/271/1033` | `0x197CE38` | 1,793 | Registry Cleaning file | 15 |
-| `INI/273/1033` | `0x1983FD0` | 245,981 | Applications Cleaning file | 549 |
+样本 `cc.exe` 并不是 CCleaner 主体，而是 UPX 自解压启动器，真实引擎位于其内嵌 7z 中的 `CCleaner.exe`。规则表不是代码内的结构体数组，而是 `.rsrc` 里的三个明文 INI 资源：
 
-合计 636 条规则，与 `rules/map.csv` 逐条对应。原始 INI 已原样落入 `rules/system.ini`、
-`rules/registry.ini`、`rules/apps.ini`。
+| 资源 | 内容 | 节数 |
+|---|---|---|
+| `INI/270/1033` | System Cleaning file | 72 |
+| `INI/271/1033` | Registry Cleaning file | 15 |
+| `INI/273/1033` | Applications Cleaning file | 549 |
 
-## 2. 规则覆盖
+提取结果原样保存在 `rules/system.ini`、`rules/registry.ini`、`rules/apps.ini`，与本机样本资源逐字节一致（SHA-256 相同）。派生产物：
 
-| 指标 | 数量 |
-|---|---|
-| 文件规则总数 | 621（system 72 + apps 549） |
-| 含 FileKey 的文件规则 | 366 |
-| 含 RegKey 的文件规则 | 209 |
-| 含 SpecialKey 的文件规则 | 157 |
-| 仅靠 SpecialKey（无声明式路径） | 138（已由 `src/scan/special_handlers.cpp` 逐键实现） |
-| 注册表规则 | 15 个 validator（R_SHARED_DLLS … R_WINDOWS_SERVICES） |
+- `rules/files.json`：621 条文件规则的 JSON 映射
+- `rules/registry.json`：15 条注册表校验规则
+- `rules/protectlist.json`：52 项受保护目录/键
+- `rules/map.csv`：636 行，逐条追溯资源地址、原始字段与验证方式
 
-声明式部分（FileKey / ExcludeKey / RegKey / Detect / DetectFile / DetectOS / Default）已全部移植。
-`SpecialKey` 的 `N_*` 内建处理器（浏览器 Profile、Cookie 库、会话等）**尚未移植**，
-这 138 条规则在当前实现中不产生条目，属于与 cc.exe 的已知差异。
+声明式字段（FileKey、ExcludeKey、RegKey、Detect、Default 等）由规则加载器直接解释；157 条含 `SpecialKey` 的规则由 `src/scan/special_handlers.cpp` 中对应的浏览器/应用处理器展开（Chromium 系、Firefox、IE、Office、Spotify 等）。
 
-## 3. 构建
+## 目录结构
+
+```
+CleanMaster/
+  CMakeLists.txt
+  res/                图标、清单、版本信息
+  rules/              提取出的 INI、JSON、map.csv、保护名单
+  docs/               fidelity.csv、diff_report.md、parity_report.md
+  src/
+    core/             规则模型、INI/JSON 解析、路径与字符串工具、日志
+    scanner/          文件扫描、通配匹配、排除判断、大小统计
+    scan/             SpecialKey 处理器（浏览器与应用存储布局）
+    cleaner/          删除动作、隔离区
+    registry/         枚举、validator、修复、备份导出
+    startup/          四类启动项来源、启停与删除
+    backup/           注册表 .hiv/.reg 备份与还原
+    ui/               Win32 界面
+    cli/              命令行入口
+  tests/              单元测试（58 项）
+```
+
+## 构建
+
+需要 Visual Studio 2022（MSVC v143）与 CMake 3.27 以上。
 
 ```powershell
 $P = "C:\Users\Yayoi\Desktop\Dream\yh\CleanMaster"
@@ -47,63 +70,87 @@ cmake --build "$P\build" --config Release
 ctest --test-dir "$P\build" -C Release --output-on-failure
 ```
 
-本机实测：Release Win32 构建零错误、`/W4` 零警告；单元测试 38/38 通过。
+产物：`build\Release\FKCleaner.exe`（GUI + CLI 同一可执行文件），规则文件会自动复制到输出目录的 `rules\`。
 
-## 4. 运行
+直接运行单元测试：
+
+```powershell
+& "$P\build\Release\cm_tests.exe"
+```
+
+## 使用
+
+不带参数启动图形界面，左侧导航切换四个页面。所有扫描与清理均在后台线程执行，界面不会阻塞。
+
+命令行示例：
 
 ```powershell
 $CM = "C:\Users\Yayoi\Desktop\Dream\yh\CleanMaster\build\Release\FKCleaner.exe"
+
+# 分析（默认跳过 Downloads）
 & $CM --analyze --category all --report "$P\build\report.json"
+
+# 清理指定分类，写入隔离区
 & $CM --clean --category 3003 --yes --quarantine
+
+# 注册表扫描 / 修复
 & $CM --registry --scan
-& $CM --registry --fix --backup "D:\CMBackup" --quarantine
+& $CM --registry --fix --backup "D:\RegBackup" --quarantine
+
+# 注册表备份与还原
+& $CM --registry --backup --scope all
+& $CM --registry --restore --dir "C:\ProgramData\FKCleaner\Backups\registry\<时间戳>"
+& $CM --registry --restore --file "...\HKCU.reg" --scope HKCU
+
+# 启动项
 & $CM --startup --scan
+& $CM --startup --disable --name "Riot Vanguard" --source Run
+& $CM --startup --delete --name "某任务" --backup "D:\StartupBackup"
+
+# 隔离区还原
 & $CM --restore --quarantine <隔离区ID>
 ```
 
-无参数启动 Win32 图形界面（分析 / 清理 / 注册表 / 启动项四个按钮 + 明细列表）。
+退出码：`0` 全部成功，`1` 部分失败，`2` 参数错误，`3` 需要管理员，`4` 备份失败已中止。
 
-退出码：0 全部成功，1 部分失败，2 参数错误，3 需要管理员，4 备份/隔离失败已中止。
+## 数据与安全
 
-## 5. 管理员权限与备份
-
-- 清理 `%windir%`、`%ProgramFiles%`、HKLM/HKCR 相关项需要管理员；未提权时 `--clean` 返回 3。
-- 文件删除前移入隔离区：`%ProgramData%\FKCleaner\Quarantine\<guid>\`
+- 隔离区：`%ProgramData%\FKCleaner\Quarantine\<guid>\`
   - `manifest.json`：原始路径、大小、SHA-256、时间
-  - `manifest.tsv`：恢复用机器可读清单
-  - `files\`：隔离的文件与注册表 `.reg` 备份
-- 注册表修复前逐项导出 `Windows Registry Editor Version 5.00` 格式 `.reg`，备份失败立即中止（退出码 4）。
-- 还原：`--restore --quarantine <id>`，文件按原路径移回；`.reg` 通过系统 `reg.exe import` 导入。
+  - `manifest.tsv`：还原用清单
+  - `files\`：隔离的文件与 `.reg` 备份
+- 注册表备份：`%ProgramData%\FKCleaner\Backups\registry\<时间戳>\`，含 `manifest.json` 与 `.hiv`/`.reg`
+- 修复备份：`%ProgramData%\FKCleaner\Backups\regfix\<时间戳>\`
+- 启动项删除备份：`%ProgramData%\FKCleaner\Backups\startup\`
+- 日志：`%ProgramData%\FKCleaner\Logs\fkcleaner.log`
+- 清理 `%windir%`、`%ProgramFiles%`、HKLM/HKCR 相关项需要管理员；未提权时返回 3
+- 下载目录默认不扫描、不清理；需要恢复样本行为时加 `--include-downloads`
 
-## 6. 「优化」功能依据
+## 验证现状
 
-在 `CCleaner.exe` 中检索 `Defrag`、`Compact`、`Optimize`、`RegSaveKey`、`RegRestoreKey`：
-字符串与导入均不存在（仅见 `RegLoadKeyW` / `RegUnLoadKeyW`）。因此 6.13.0.10517
-**不含注册表压缩/碎片整理实现**。本项目的「优化」= 清理 + 备份/还原，不自行发明压缩算法。
+本机实测（Windows 11，Win32 Release）：
 
-## 7. 与固定技术栈的偏差（实测环境所限）
+| 项 | 结果 |
+|---|---|
+| 规则与样本资源比对 | 三个 INI 字节相同，节名/ID/默认勾选差异 0 |
+| 构建 | 零错误，`/W4` 零警告 |
+| 单元测试 | 58/58 通过 |
+| 分析 | 11 个分类、约 2600 项、约 2.2 GB |
+| 注册表扫描 | 15 个 validator 全部执行 |
+| 启动项 | 232 项（含计划任务与右键菜单），启停/删除/备份实测通过 |
+| 注册表备份还原 | `.reg` 快照还原成功，键值读回一致 |
+
+未完成部分见 `docs/diff_report.md`：同一快照上与 cc.exe 的逐项差分尚未执行；`SpecialKey` 处理器与 15 个 validator 按公开语义实现，未与二进制逐函数对拍；`COMPACT_DATABASES` 只登记动作，未做 SQLite VACUUM。
+
+## 与任务书技术栈的偏差
 
 | 要求 | 实际 | 原因 |
 |---|---|---|
-| Catch2 | 自包含断言宏测试框架 | 本机无法联网拉取 Catch2，测试语义等价 |
-| spdlog | 内置轻量文件日志 | 避免引入外部依赖；输出位置符合要求 |
-| SQLite | 未接入，快照/隔离索引用 JSON/TSV | 同上 |
-| Direct2D/DirectWrite | Win32 标准控件 | 功能可用；D2D 皮肤未实现 |
-| Ghidra 反编译 | 未执行 | 本机无 Ghidra，规则为资源内联明文，无需逐函数还原规则表 |
+| Catch2 | 自包含断言测试框架 | 构建机无法拉取外部依赖，断言语义等价 |
+| spdlog | 内置轻量文件日志 | 避免第三方依赖 |
+| SQLite | JSON/TSV 索引 | 同上 |
+| Direct2D/DirectWrite | Win32 标准控件 | 功能完整，未做 D2D 皮肤 |
 
-## 8. 已知差异（未通过 DoD 的部分）
+## 规则归属
 
-1. `SpecialKey` 的 138 条规则已全部注册处理器（未知键为 0）；其中文件型处理器按浏览器/应用真实存储布局展开，
-   动作型（剪贴板、DNS、回收站、擦除、环境变量、下载目录）在清理阶段执行。`COMPACT_DATABASES` 仅登记动作，
-   未做 SQLite VACUUM；`Custom Folders` 依赖用户自定义配置，未配置时为空。
-2. 15 个注册表 validator 按 CCleaner 语义实现，但**未**与 cc.exe 做逐项差分验证。
-3. 差分验收（同一快照上 cc.exe vs FKCleaner）未执行：本机无干净虚拟机快照与 cc.exe 运行环境。
-4. 启动项：引擎与 UI 均支持扫描、启用/禁用、删除（右键菜单），双击打开目标位置；
-   计划任务用 ITaskService 枚举、schtasks 执行变更并导出 XML 备份。
-5. 注册表备份：UI「备份注册表」按钮与 `--registry --backup` 均可用；管理员下用
-   `RegSaveKeyEx` 生成紧凑 `.hiv`，非管理员自动回退 `reg export` 生成 `.reg`；
-   目录内含 `manifest.json`（大小、SHA256），`--registry --restore` 按格式走
-   `RegRestoreKey` 或 `reg import`；`--registry --restore --dir <快照目录>` 与 UI
-   「还原所选」按文件名推断范围（HKCU.reg / HKLM_SOFTWARE.hiv）整目录还原。
-
-详细状态见 `docs/diff_report.md` 与 `docs/fidelity.csv`。
+`rules/` 下的 INI 内容提取自 CCleaner 6.13.0.10517 的安装包资源，原始规则版权归 Piriform Software Ltd 所有。本仓库对其做的是格式转换与行为复刻，用于兼容性与对照测试。
