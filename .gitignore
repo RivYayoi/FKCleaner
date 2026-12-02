@@ -1,0 +1,25 @@
+# 构建产物
+/build/
+/out/
+/.vs/
+CMakeUserPresets.json
+
+# 二进制与调试文件
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+*.ipdb
+*.iobj
+
+# 运行时产物
+*.log
+/report.json
+/diff/
+
+# 编辑器
+.vscode/
+*.user

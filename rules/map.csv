@@ -1,0 +1,637 @@
+categoryId,分类名,二进制地址,原始字符串,JSON字段,C++结构体字段,验证方式,验证结论
+3005,Microsoft Edge - Internet Cache,0x0197D75A,[Microsoft Edge - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3005,Microsoft Edge - Internet History,0x0197DA76,[Microsoft Edge - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3005,Microsoft Edge - Cookies,0x0197DD97,[Microsoft Edge - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3005,Microsoft Edge - Download History,0x0197E0AF,[Microsoft Edge - Download History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3005,Microsoft Edge - Last Download Location,0x0197E3D9,[Microsoft Edge - Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3005,Microsoft Edge - Session,0x0197E6FF,[Microsoft Edge - Session],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3005,Microsoft Edge - Set Aside Tabs,0x0197E934,[Microsoft Edge - Set Aside Tabs],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3005,Microsoft Edge - Recently Typed URLs,0x0197EB77,[Microsoft Edge - Recently Typed URLs],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3005,Microsoft Edge - Saved Form Information,0x0197F1AD,[Microsoft Edge - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3005,Microsoft Edge - Saved Passwords,0x0197F558,[Microsoft Edge - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3005,Microsoft Edge - Saved Cards,0x0197F911,[Microsoft Edge - Saved Cards],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3006,Edge Chromium - Internet Cache,0x0197FA7F,[Edge Chromium - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3006,Edge Chromium - Cookies,0x0197FB1D,[Edge Chromium - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3006,Edge Chromium - Internet History,0x0197FBB6,[Edge Chromium - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3006,Edge Chromium - Download History,0x0197FC58,[Edge Chromium - Download History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3006,Edge Chromium - Last Download Location,0x0197FCFB,[Edge Chromium - Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3006,Edge Chromium - Session,0x0197FDB2,[Edge Chromium - Session],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3006,Edge Chromium - Saved Form Information,0x0197FE4C,[Edge Chromium - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3006,Edge Chromium - Saved Passwords,0x0197FEF2,[Edge Chromium - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3006,Edge Chromium - Compact Databases,0x0197FFA6,[Edge Chromium - Compact Databases],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3001,Temporary Internet Files,0x01980054,[Temporary Internet Files],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3001,History,0x019800F2,[History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3001,Cookies,0x019801CF,[Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3001,Recently Typed URLs,0x019802B0,[Recently Typed URLs],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3001,Delete Index.dat files,0x0198049F,[Delete Index.dat files],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3001,Last Download Location,0x0198053F,[Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3001,Autocomplete Form History,0x0198067A,[Autocomplete Form History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3001,Saved Passwords,0x01980713,[Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3002,Recent Documents,0x019807AF,[Recent Documents],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3002,Run (in Start Menu),0x019808C6,[Run (in Start Menu)],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3002,Search Assistant Autocomplete,0x0198095D,[Search Assistant Autocomplete],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3002,Other Explorer MRUs,0x01980A1F,[Other Explorer MRUs],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3003,Empty Recycle Bin,0x019810E6,[Empty Recycle Bin],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3003,Temporary Files,0x01981152,[Temporary Files],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3003,Clipboard,0x019811B6,[Clipboard],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3003,Memory Dumps,0x01981219,[Memory Dumps],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3003,Chkdsk File Fragments,0x019812FE,[Chkdsk File Fragments],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3003,Windows Log Files,0x01981371,[Windows Log Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3003,Windows Event Trace Logs,0x01981B6E,[Windows Event Trace Logs],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3003,Windows Error Reporting,0x01981C2E,[Windows Error Reporting],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3003,DNS Cache,0x01981F39,[DNS Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3004,Windows Event Logs,0x01981FA9,[Windows Event Logs],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3003,Windows Widgets,0x0198202E,[Windows Widgets],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3004,Old Prefetch data,0x01982393,[Old Prefetch data],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3004,Menu Order Cache,0x01982444,[Menu Order Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3004,Tray Notifications Cache,0x019824DE,[Tray Notifications Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3004,Window Size/Location Cache,0x01982719,[Window Size/Location Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3004,Environment Path,0x01982806,[Environment Path],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3004,User Assist History,0x01982867,[User Assist History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3004,IIS Log Files,0x01982A9D,[IIS Log Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3004,Hotfix Uninstallers,0x01982BAA,[Hotfix Uninstallers],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3004,Custom Folders,0x01982C13,[Custom Folders],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3003,Start Menu Shortcuts,0x01982C6F,[Start Menu Shortcuts],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3003,Desktop Shortcuts,0x01982CD9,[Desktop Shortcuts],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3002,Thumbnail Cache,0x01982D3E,[Thumbnail Cache],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3004,Wipe Free Space,0x01982E4D,[Wipe Free Space],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3002,Taskbar Jump Lists,0x01982EFE,[Taskbar Jump Lists],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3002,Network Passwords,0x01982F78,[Network Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3003,Driver Installation Log Files,0x01983029,[Driver Installation Log Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3003,Windows Delivery Optimization Files,0x019830E4,[Windows Delivery Optimization Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3003,Windows Notifications,0x019832A9,[Windows Notifications],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3003,Network Data Usage,0x01983383,[Network Data Usage],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3006,Edge Chromium - Metrics Temp Files,0x01983444,[Edge Chromium - Metrics Temp Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3006,Edge Chromium - Bookmarks Backup,0x01983613,[Edge Chromium - Bookmarks Backup],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3007,Apps/Programs,0x01983722,[Apps/Programs],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3007,Compressed Files,0x019837D2,[Compressed Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3007,Pictures/Images,0x019838A6,[Pictures/Images],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3007,Audio/Video,0x0198399D,[Audio/Video],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3007,Documents,0x01983A8A,[Documents],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3007,Others,0x01983B83,[Others],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3003,Windows Web Cache,0x01983E54,[Windows Web Cache],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3003,Windows Defender Backup,0x01983F1D,[Windows Defender Backup],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3501,Missing Shared DLLs,0x0197CF5E,[Missing Shared DLLs],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,Invalid File Extensions,0x0197CFC8,[Invalid File Extensions],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,ActiveX and Class Issues,0x0197D034,[ActiveX and Class Issues],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,Interface,0x0197D09F,[Interface],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,Applications,0x0197D0FD,[Applications],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,Fonts,0x0197D161,[Fonts],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,Application Paths,0x0197D1B7,[Application Paths],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,Help Files,0x0197D21D,[Help Files],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,Installer,0x0197D277,[Installer],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,Obsolete Software,0x0197D2D5,[Obsolete Software],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,Run At Startup,0x0197D33D,[Run At Startup],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,Start Menu Ordering,0x0197D3A1,[Start Menu Ordering],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,MUI Cache,0x0197D40E,[MUI Cache],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,Sound Events,0x0197D46B,[Sound Events],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3501,Windows Services,0x0197D4CF,[Windows Services],validator,RegistryRule::validator,SpecialKey1 字符串,已确认 (资源内联)
+3038,AVG Secure Browser - Internet Cache,0x01984394,[AVG Secure Browser - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3038,AVG Secure Browser - Internet History,0x01984441,[AVG Secure Browser - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3038,AVG Secure Browser - Download History,0x019844F2,[AVG Secure Browser - Download History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3038,AVG Secure Browser - Last Download Location,0x019845A4,[AVG Secure Browser - Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3038,AVG Secure Browser - Cookies,0x0198466A,[AVG Secure Browser - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3038,AVG Secure Browser - Saved Form Information,0x01984712,[AVG Secure Browser - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3038,AVG Secure Browser - Saved Passwords,0x019847C7,[AVG Secure Browser - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3038,AVG Secure Browser - Session,0x0198488A,[AVG Secure Browser - Session],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3038,AVG Secure Browser - Compact Databases,0x01984933,[AVG Secure Browser - Compact Databases],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3032,CCleaner Browser - Internet Cache,0x019849F0,[CCleaner Browser - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3032,CCleaner Browser - Internet History,0x01984B05,[CCleaner Browser - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3032,CCleaner Browser - Download History,0x01984C1E,[CCleaner Browser - Download History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3032,CCleaner Browser - Last Download Location,0x01984D38,[CCleaner Browser - Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3032,CCleaner Browser - Cookies,0x01984E66,[CCleaner Browser - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3032,CCleaner Browser - Saved Form Information,0x01984F76,[CCleaner Browser - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3032,CCleaner Browser - Saved Passwords,0x01985093,[CCleaner Browser - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3032,CCleaner Browser - Session,0x019851BE,[CCleaner Browser - Session],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3032,CCleaner Browser - Compact Databases,0x019852CF,[CCleaner Browser - Compact Databases],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3037,Avast Secure Browser - Internet Cache,0x019853F4,[Avast Secure Browser - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3037,Avast Secure Browser - Internet History,0x019854A7,[Avast Secure Browser - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3037,Avast Secure Browser - Download History,0x0198555E,[Avast Secure Browser - Download History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3037,Avast Secure Browser - Last Download Location,0x01985616,[Avast Secure Browser - Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3037,Avast Secure Browser - Cookies,0x019856E2,[Avast Secure Browser - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3037,Avast Secure Browser - Saved Form Information,0x01985790,[Avast Secure Browser - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3037,Avast Secure Browser - Saved Passwords,0x0198584B,[Avast Secure Browser - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3037,Avast Secure Browser - Session,0x01985914,[Avast Secure Browser - Session],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3037,Avast Secure Browser - Compact Databases,0x019859C3,[Avast Secure Browser - Compact Databases],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3026,Mozilla - Internet Cache,0x01985A86,[Mozilla - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3026,Mozilla - Internet History,0x01985B0E,[Mozilla - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3026,Mozilla - Download History,0x01985B9A,[Mozilla - Download History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3026,Mozilla - Cookies,0x01985C27,[Mozilla - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3026,Mozilla - Saved Form Information,0x01985CAA,[Mozilla - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3026,Mozilla - Last Download Location,0x01985D3A,[Mozilla - Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3026,Mozilla - Saved Passwords,0x01985DDB,[Mozilla - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3026,Mozilla - Session,0x01985E6A,[Mozilla - Session],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3026,Mozilla - Site Preferences,0x01985EEE,[Mozilla - Site Preferences],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3026,Mozilla - Compact Databases,0x01985F84,[Mozilla - Compact Databases],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3026,Mozilla - Crash Reports,0x0198601C,[Mozilla - Crash Reports],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3026,Mozilla - Bookmarks Backup,0x019860AC,[Mozilla - Bookmarks Backup],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3030,Thunderbird - Internet Cache,0x0198613A,[Thunderbird - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3030,Thunderbird - Internet History,0x019861D2,[Thunderbird - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3030,Thunderbird - Download History,0x0198626E,[Thunderbird - Download History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3030,Thunderbird - Cookies,0x0198630B,[Thunderbird - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3030,Thunderbird - Saved Form Information,0x0198639E,[Thunderbird - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3030,Thunderbird - Last Download Location,0x0198643E,[Thunderbird - Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3030,Thunderbird - Saved Passwords,0x019864EF,[Thunderbird - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3030,Thunderbird - Session,0x0198658E,[Thunderbird - Session],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3030,Thunderbird - Site Preferences,0x01986622,[Thunderbird - Site Preferences],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3030,Thunderbird - Compact Databases,0x019866C8,[Thunderbird - Compact Databases],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3027,Opera - Internet Cache,0x01986770,[Opera - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3027,Opera - Internet History,0x019867F6,[Opera - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3027,Opera - Cookies,0x01986880,[Opera - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3027,Opera - Download History,0x01986901,[Opera - Download History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3027,Opera - Recently Typed URLs,0x0198698C,[Opera - Recently Typed URLs],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3027,Opera - Last Download Location,0x01986A25,[Opera - Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3027,Opera - Saved Passwords,0x01986AC4,[Opera - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3027,Opera - Session,0x01986B51,[Opera - Session],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3027,Opera - Saved Form Information,0x01986BD3,[Opera - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3027,Opera - Website Icons,0x01986C61,[Opera - Website Icons],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3027,Opera - Compact Databases,0x01986CEE,[Opera - Compact Databases],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3028,Safari - Internet Cache,0x01986D84,[Safari - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3028,Safari - Internet History,0x01986E3C,[Safari - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3028,Safari - Cookies,0x0198704A,[Safari - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3028,Safari - Saved Form Information,0x019870E1,[Safari - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3028,Safari - Saved Passwords,0x019871A6,[Safari - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3029,Google Chrome - Internet Cache,0x0198723F,[Google Chrome - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3029,Google Chrome - Internet History,0x019872CF,[Google Chrome - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3029,Google Chrome - Download History,0x01987363,[Google Chrome - Download History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3029,Google Chrome - Last Download Location,0x019873F8,[Google Chrome - Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3029,Google Chrome - Cookies,0x019874A1,[Google Chrome - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3029,Google Chrome - Saved Form Information,0x0198752C,[Google Chrome - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3029,Google Chrome - Saved Passwords,0x019875C4,[Google Chrome - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3029,Google Chrome - Session,0x0198766A,[Google Chrome - Session],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3029,Google Chrome - Compact Databases,0x019876F6,[Google Chrome - Compact Databases],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3033,Vivaldi - Internet Cache,0x01987796,[Vivaldi - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3033,Vivaldi - Internet History,0x01987822,[Vivaldi - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3033,Vivaldi - Download History,0x019878B2,[Vivaldi - Download History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3033,Vivaldi - Last Download Location,0x01987943,[Vivaldi - Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3033,Vivaldi - Cookies,0x019879E8,[Vivaldi - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3033,Vivaldi - Saved Form Information,0x01987A6F,[Vivaldi - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3033,Vivaldi - Saved Passwords,0x01987B03,[Vivaldi - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3033,Vivaldi - Session,0x01987BA5,[Vivaldi - Session],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3033,Vivaldi - Compact Databases,0x01987C2D,[Vivaldi - Compact Databases],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3034,Brave - Internet Cache,0x01987CC9,[Brave - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3034,Brave - Internet History,0x01987D4F,[Brave - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3034,Brave - Download History,0x01987DD9,[Brave - Download History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3034,Brave - Last Download Location,0x01987E64,[Brave - Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3034,Brave - Cookies,0x01987F03,[Brave - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3034,Brave - Saved Form Information,0x01987F84,[Brave - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3034,Brave - Saved Passwords,0x01988012,[Brave - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3034,Brave - Session,0x019880AE,[Brave - Session],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3034,Brave - Compact Databases,0x01988130,[Brave - Compact Databases],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3035,OperaGX - Internet Cache,0x019881C6,[OperaGX - Internet Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3035,OperaGX - Internet History,0x01988254,[OperaGX - Internet History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3035,OperaGX - Cookies,0x019882E6,[OperaGX - Cookies],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3035,OperaGX - Download History,0x0198836F,[OperaGX - Download History],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3035,OperaGX - Last Download Location,0x01988402,[OperaGX - Last Download Location],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3035,OperaGX - Saved Passwords,0x019884A9,[OperaGX - Saved Passwords],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3035,OperaGX - Session,0x0198853E,[OperaGX - Session],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3035,OperaGX - Saved Form Information,0x019885C8,[OperaGX - Saved Form Information],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3035,OperaGX - Compact Databases,0x0198865E,[OperaGX - Compact Databases],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Acrobat Reader 5.0,0x019886FC,[Adobe Acrobat Reader 5.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Acrobat Reader 6.0,0x019887CF,[Adobe Acrobat Reader 6.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Acrobat Reader 7.0,0x01988895,[Adobe Acrobat Reader 7.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Reader 8.0,0x01988A8B,[Adobe Reader 8.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Reader 9.0,0x01988B7D,[Adobe Reader 9.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Reader 10.0,0x01988CA6,[Adobe Reader 10.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Reader 11.0,0x01988DD4,[Adobe Reader 11.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Reader DC,0x01988F02,[Adobe Reader DC],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Acrobat 8.0,0x01989099,[Adobe Acrobat 8.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Acrobat 9.0,0x0198918A,[Adobe Acrobat 9.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Acrobat 10.0,0x019892E9,[Adobe Acrobat 10.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Acrobat XI,0x0198944E,[Adobe Acrobat XI],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe ImageReady 7.0,0x019895BE,[Adobe ImageReady 7.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe ImageReady CS,0x019896F2,[Adobe ImageReady CS],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Photoshop 6.0,0x01989825,[Adobe Photoshop 6.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Photoshop 7.0,0x019898C7,[Adobe Photoshop 7.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Photoshop CS,0x01989969,[Adobe Photoshop CS],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Photoshop CS2,0x01989A0A,[Adobe Photoshop CS2],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Photoshop CS3,0x01989B1B,[Adobe Photoshop CS3],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Photoshop CS4,0x01989C00,[Adobe Photoshop CS4],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Photoshop CS5,0x01989CE5,[Adobe Photoshop CS5],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Photoshop CS6,0x01989DCA,[Adobe Photoshop CS6],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Photoshop Elements 12,0x01989EAF,[Adobe Photoshop Elements 12],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Illustrator,0x0198A173,[Adobe Illustrator],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,Adobe Air,0x0198A22E,[Adobe Air],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Dreamweaver,0x0198A2B6,[Adobe Dreamweaver],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Premiere Pro CC,0x0198A3AF,[Adobe Premiere Pro CC],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Premiere Elements 12,0x0198A63C,[Adobe Premiere Elements 12],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Acrobat Distiller 10,0x0198A815,[Acrobat Distiller 10],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Advanced Searchbar,0x0198A905,[Advanced Searchbar],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Yahoo Toolbar,0x0198AA01,[Yahoo Toolbar],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,Windows Live Toolbar,0x0198AA97,[Windows Live Toolbar],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,Google Toolbar,0x0198AB8C,[Google Toolbar],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,Google Toolbar IE,0x0198AC6A,[Google Toolbar IE],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Google Deskbar,0x0198AD09,[Google Deskbar],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,Google Calendar Sync,0x0198ADCD,[Google Calendar Sync],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Google Talk,0x0198AE81,[Google Talk],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Kantaris Media Player,0x0198AFE0,[Kantaris Media Player],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,KMPlayer,0x0198B0A5,[KMPlayer],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Windows Media Player,0x0198B19F,[Windows Media Player],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Windows Media Center,0x0198B5BC,[Windows Media Center],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Real Player,0x0198B6CD,[Real Player],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Real Player SP,0x0198C083,[Real Player SP],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Real Player 15,0x0198CA91,[Real Player 15],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Real Player 16,0x0198CFA7,[Real Player 16],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Real Player Cloud,0x0198D4BD,[Real Player Cloud],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,RealTimes,0x0198DCF1,[RealTimes],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Quicktime Player,0x0198E576,[Quicktime Player],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,AVI Preview,0x0198E7CC,[AVI Preview],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Steam,0x0198E8E5,[Steam],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Xfire,0x0198E9D6,[Xfire],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,XML Spy,0x0198EAE5,[XML Spy],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Oxygen XML Editor,0x0198EBB0,[Oxygen XML Editor],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,SWiSH,0x0198ECAF,[SWiSH],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Paint Shop Pro 7.0,0x0198ED46,[Paint Shop Pro 7.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Paint Shop Pro 8.0,0x0198EEFD,[Paint Shop Pro 8.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Paint Shop Pro 9.0,0x0198F116,[Paint Shop Pro 9.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Paint Shop Pro X,0x0198F292,[Paint Shop Pro X],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Paint Shop Pro XI,0x0198F40E,[Paint Shop Pro XI],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Paint Shop Pro X2,0x0198F58B,[Paint Shop Pro X2],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Paint Shop Pro X3,0x0198F851,[Paint Shop Pro X3],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Corel PaintShop Pro X4,0x0198F9CE,[Corel PaintShop Pro X4],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Corel PaintShop Pro X5,0x0198FB97,[Corel PaintShop Pro X5],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Corel PaintShop Pro X6,0x0198FD60,[Corel PaintShop Pro X6],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,MS Works 4.0,0x0198FF65,[MS Works 4.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Office 97,0x01990006,[Office 97],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Office XP,0x01990261,[Office XP],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Office 2003,0x0199053B,[Office 2003],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Office 2007,0x01990C86,[Office 2007],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Office 2010,0x019913B2,[Office 2010],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Office 2013,0x0199465A,[Office 2013],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Office 2016,0x019948BB,[Office 2016],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Installshield Developer 7.0,0x01994C3C,[Installshield Developer 7.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Macromedia Flash 4.0,0x01994CFB,[Macromedia Flash 4.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Macromedia Flash 5.0,0x01994DA1,[Macromedia Flash 5.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Macromedia Flash MX,0x01994E47,[Macromedia Flash MX],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Macromedia Flash MX 2004,0x01994EEC,[Macromedia Flash MX 2004],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Adobe Flash Player,0x01994F96,[Adobe Flash Player],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Macromedia Homesite 5.0,0x019952DF,[Macromedia Homesite 5.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Macromedia Fireworks 6.0,0x01995387,[Macromedia Fireworks 6.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Adobe Fireworks 6.0,0x01995437,[Adobe Fireworks 6.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Macromedia Dreamweaver MX,0x01995528,[Macromedia Dreamweaver MX],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Macromedia Shockwave 10,0x019955EB,[Macromedia Shockwave 10],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Macromedia Shockwave 11,0x019957A1,[Macromedia Shockwave 11],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Microsoft Silverlight,0x01995A58,[Microsoft Silverlight],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Ulead Smart Saver Pro 3.0,0x01995C82,[Ulead Smart Saver Pro 3.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,Norton AntiVirus,0x01995D55,[Norton AntiVirus],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Symantec AntiVirus,0x01995EB8,[Symantec AntiVirus],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3025,MS Snapshot Viewer,0x01996020,[MS Snapshot Viewer],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3025,Remote Desktop,0x019960D2,[Remote Desktop],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3025,MS Management Console,0x01996218,[MS Management Console],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3025,MS Wordpad,0x019962E7,[MS Wordpad],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3025,MS Paint,0x019963BF,[MS Paint],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3025,MS Photo Editor,0x01996491,[MS Photo Editor],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3025,MS Search,0x019967AF,[MS Search],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3025,Search Charm History,0x0199684B,[Search Charm History],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Nero Burning ROM,0x019968E2,[Nero Burning ROM],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Nero Burning ROM 9,0x01996B92,[Nero Burning ROM 9],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Nero Burning ROM 10,0x01996D90,[Nero Burning ROM 10],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Nero Burning ROM 2014,0x01996FD8,[Nero Burning ROM 2014],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Nero 12 Platinum HD Suite,0x01997339,[Nero 12 Platinum HD Suite],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Nero 14 Platinum HD Suite,0x019978A7,[Nero 14 Platinum HD Suite],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Nero Video 11,0x019980ED,[Nero Video 11],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Nero Vision 10,0x0199822E,[Nero Vision 10],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Nero BackItUp 2014,0x0199836A,[Nero BackItUp 2014],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Nero Express 2014,0x01998454,[Nero Express 2014],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,WinAce 2.0,0x019986A8,[WinAce 2.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,SpyBot Search and Destroy,0x01998771,[SpyBot Search and Destroy],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Ad-Aware SE Personal,0x0199899B,[Ad-Aware SE Personal],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Ad-Aware SE Professional,0x01998A98,[Ad-Aware SE Professional],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Ad-Aware SE Plus,0x01998BA1,[Ad-Aware SE Plus],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Ad-Aware,0x01998C92,[Ad-Aware],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Webroot SpySweeper,0x01998D39,[Webroot SpySweeper],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Driver Cleaner Pro,0x01998E00,[Driver Cleaner Pro],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Kazaa (Search History),0x01998EB1,[Kazaa (Search History)],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,Netscape Navigator 4.x,0x01998F35,[Netscape Navigator 4.x],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Microsoft Visual Studio 6.0,0x01999033,[Microsoft Visual Studio 6.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Axialis IconWorkshop,0x019991A8,[Axialis IconWorkshop],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,eMule (Search History),0x01999350,[eMule (Search History)],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,eMule (File Hashes),0x01999462,[eMule (File Hashes)],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,WinISO,0x0199959C,[WinISO],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,IsoBuster,0x01999612,[IsoBuster],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Media Player Classic,0x019996B6,[Media Player Classic],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,BSPlayer,0x0199A47F,[BSPlayer],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,VLC Media Player,0x0199A67D,[VLC Media Player],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,MediaMonkey,0x0199A916,[MediaMonkey],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Winamp,0x0199AA17,[Winamp],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,MusicMatch Jukebox,0x0199AB44,[MusicMatch Jukebox],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Sound Forge 6.0,0x0199AC33,[Sound Forge 6.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Audacity,0x0199AE44,[Audacity],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,Windows Live Messenger,0x0199AECE,[Windows Live Messenger],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Skype,0x0199B083,[Skype],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,AOL Instant Messenger,0x0199B407,[AOL Instant Messenger],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Camfrog Video Chat,0x0199B51C,[Camfrog Video Chat],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Miranda Instant Messenger,0x0199B61B,[Miranda Instant Messenger],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Pidgin,0x0199B6F9,[Pidgin],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Yahoo Messenger,0x0199B7B6,[Yahoo Messenger],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,ooVoo,0x0199B953,[ooVoo],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,TeamSpeak,0x0199BA08,[TeamSpeak],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Ventrilo Client,0x0199BB1F,[Ventrilo Client],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Ventrilo Server,0x0199BC09,[Ventrilo Server],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,MySpaceIM,0x0199BCAC,[MySpaceIM],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Acronis True Image,0x0199BD57,[Acronis True Image],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,WinZip,0x0199BF1E,[WinZip],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,WinRAR,0x0199C7BA,[WinRAR],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,7-Zip,0x0199C9C1,[7-Zip],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,BitZipper,0x0199CB66,[BitZipper],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,PowerArchiver,0x0199CD8A,[PowerArchiver],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,PowerArchiver 2013,0x0199D0B5,[PowerArchiver 2013],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,ZipMagic,0x0199D9CD,[ZipMagic],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,PicoZip,0x0199DB36,[PicoZip],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,PKZip,0x0199DBDC,[PKZip],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,Java,0x0199DC62,[Java],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,FreshDownload,0x0199DF2C,[FreshDownload],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Windows Movie Maker,0x0199DFD2,[Windows Movie Maker],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,TextPad,0x0199E07B,[TextPad],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,VirtualDub,0x0199E147,[VirtualDub],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3025,RegEdit,0x0199E1DD,[RegEdit],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3025,DirectX Shader Cache,0x0199E262,[DirectX Shader Cache],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3025,Game Explorer,0x0199E318,[Game Explorer],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,AceHTML 5,0x0199E4C0,[AceHTML 5],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,Alcohol 120%,0x0199E63B,[Alcohol 120%],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Alcohol 52%,0x0199E7C1,[Alcohol 52%],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,LeechGet,0x0199E967,[LeechGet],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,GetRight,0x0199E9F8,[GetRight],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Download Accelerator Plus,0x0199EB24,[Download Accelerator Plus],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Free Download Manager,0x0199ED9B,[Free Download Manager],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Internet Download Accelerator,0x0199EF52,[Internet Download Accelerator],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Internet Download Manager,0x0199F0EF,[Internet Download Manager],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Orbit Downloader,0x0199F22A,[Orbit Downloader],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Morpheus,0x0199F2B8,[Morpheus],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,VNCViewer 3,0x0199F347,[VNCViewer 3],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,VNCViewer 4,0x0199F3CD,[VNCViewer 4],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,DVD Shrink,0x0199F45D,[DVD Shrink],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Tivo Desktop,0x0199F5B1,[Tivo Desktop],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,CA Anti-Virus,0x0199F63E,[CA Anti-Virus],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,ZoneAlarm (Logs),0x0199F8C5,[ZoneAlarm (Logs)],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Google Earth,0x0199F9F6,[Google Earth],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,PerfectDisk 7.0,0x0199FD8F,[PerfectDisk 7.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Daemon Tools,0x0199FE38,[Daemon Tools],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Vuze,0x0199FFDB,[Vuze],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,BitTorrent,0x019A0125,[BitTorrent],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,FrostWire,0x019A01E3,[FrostWire],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,uTorrent,0x019A02D2,[uTorrent],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Shareaza,0x019A0441,[Shareaza],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,iMesh,0x019A0545,[iMesh],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,BearShare,0x019A0634,[BearShare],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,DC++,0x019A073F,[DC++],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Ares,0x019A089E,[Ares],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,CuteFTP Pro 7.0,0x019A0924,[CuteFTP Pro 7.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,CuteFTP Home 7.0,0x019A0A2E,[CuteFTP Home 7.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,CuteFTP Pro 8.0,0x019A0B29,[CuteFTP Pro 8.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,CuteFTP Home 8.0,0x019A0C33,[CuteFTP Home 8.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,CuteFTP 9,0x019A0DBB,[CuteFTP 9],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Core FTP,0x019A0FA2,[Core FTP],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,FileZilla,0x019A1045,[FileZilla],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,SmartFTP,0x019A1106,[SmartFTP],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,ClamWin,0x019A1209,[ClamWin],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Ewido Anti-Malware (Log),0x019A12E0,[Ewido Anti-Malware (Log)],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,AVG Anti-Spyware,0x019A13B4,[AVG Anti-Spyware],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Malwarebytes Anti-Malware,0x019A1461,[Malwarebytes Anti-Malware],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Spyware Terminator,0x019A1687,[Spyware Terminator],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,SUPERAntiSpyware,0x019A175B,[SUPERAntiSpyware],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,A-Squared,0x019A1868,[A-Squared],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Foxit Reader,0x019A190C,[Foxit Reader],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Foxit Reader 6.0,0x019A19F7,[Foxit Reader 6.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Foxit Reader 7.0,0x019A1D66,[Foxit Reader 7.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Foxit Reader 8.0,0x019A20D5,[Foxit Reader 8.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Foxit Reader 9.0,0x019A242A,[Foxit Reader 9.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Paint.NET,0x019A28E8,[Paint.NET],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,OpenOffice 1.14,0x019A2F76,[OpenOffice 1.14],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,OpenOffice 2.0,0x019A3058,[OpenOffice 2.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,OpenOffice 2.1,0x019A3125,[OpenOffice 2.1],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,OpenOffice 3,0x019A31F2,[OpenOffice 3],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,OpenOffice 4,0x019A3450,[OpenOffice 4],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Slack,0x019A3680,[Slack],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Grisoft AVG 7.0,0x019A3857,[Grisoft AVG 7.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,AVG AntiVirus 8.0,0x019A3AF1,[AVG AntiVirus 8.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,AVG AntiVirus 9.0,0x019A3C0B,[AVG AntiVirus 9.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,AVG AntiVirus 10.0,0x019A3D25,[AVG AntiVirus 10.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,AVG AntiVirus 2012,0x019A3EE8,[AVG AntiVirus 2012],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,AVG AntiVirus 2013,0x019A40C1,[AVG AntiVirus 2013],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,AntiVir Desktop,0x019A429A,[AntiVir Desktop],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Avira System Speedup,0x019A47B0,[Avira System Speedup],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Avast! Antivirus 4,0x019A497B,[Avast! Antivirus 4],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Avast! Antivirus 5,0x019A4AB9,[Avast! Antivirus 5],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Avast! Antivirus,0x019A4BF5,[Avast! Antivirus],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,BitDefender,0x019A4E02,[BitDefender],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,TUGZip,0x019A4F43,[TUGZip],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,Windows Defender,0x019A5012,[Windows Defender],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,IZArc,0x019A528F,[IZArc],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,Google Toolbar Firefox,0x019A537E,[Google Toolbar Firefox],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,MS Search Helper Extension,0x019A540E,[MS Search Helper Extension],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,MS Office Picture Manager,0x019A555E,[MS Office Picture Manager],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,ImgBurn,0x019A5638,[ImgBurn],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,CloneCD,0x019A59E3,[CloneCD],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Virtual Clone Drive,0x019A5A7D,[Virtual Clone Drive],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,WinPatrol,0x019A5B33,[WinPatrol],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,LogMeIn,0x019A5C01,[LogMeIn],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Ashampoo Burning Studio 10,0x019A5D59,[Ashampoo Burning Studio 10],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Ashampoo Burning Studio 11,0x019A5E90,[Ashampoo Burning Studio 11],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Ashampoo Burning Studio 14,0x019A5FC6,[Ashampoo Burning Studio 14],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,ExamDiff,0x019A60CF,[ExamDiff],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,ExamDiff Pro,0x019A6294,[ExamDiff Pro],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,Compare It!,0x019A6550,[Compare It!],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,WinDiff,0x019A68EA,[WinDiff],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,FeedDemon,0x019A69AC,[FeedDemon],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Last.FM,0x019A6B07,[Last.FM],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Pando,0x019A6BCA,[Pando],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Sandboxie,0x019A6C5B,[Sandboxie],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Snagit 9,0x019A6D78,[Snagit 9],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Snagit 10,0x019A6E8C,[Snagit 10],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Snagit 11,0x019A7063,[Snagit 11],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Snagit 12,0x019A723A,[Snagit 12],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Ditto,0x019A7415,[Ditto],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Evernote,0x019A7488,[Evernote],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,I2P,0x019A7511,[I2P],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,McAfee AntiVirus,0x019A757D,[McAfee AntiVirus],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,PerfectDisk 8,0x019A76B8,[PerfectDisk 8],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,PerfectDisk 9,0x019A7759,[PerfectDisk 9],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,PerfectDisk 10,0x019A77FA,[PerfectDisk 10],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,PerfectDisk 11,0x019A789E,[PerfectDisk 11],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,PerfectDisk 12,0x019A7942,[PerfectDisk 12],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,PerfectDisk 12.5,0x019A79E6,[PerfectDisk 12.5],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,PowerISO,0x019A7A8C,[PowerISO],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,UltraISO,0x019A7CEC,[UltraISO],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,GIMP 2.4,0x019A7F82,[GIMP 2.4],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,GIMP 2.6,0x019A8037,[GIMP 2.6],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,GIMP 2.8,0x019A80C0,[GIMP 2.8],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Go!Zilla,0x019A8149,[Go!Zilla],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,MagicISO,0x019A81C7,[MagicISO],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,Zune,0x019A8243,[Zune],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,BreezeBrowser Pro,0x019A8317,[BreezeBrowser Pro],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,FastStone Image Viewer,0x019A8602,[FastStone Image Viewer],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,FastStone Capture,0x019A869F,[FastStone Capture],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,AkelPad,0x019A87E9,[AkelPad],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,Notepad++,0x019A88A3,[Notepad++],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,NoteXpad,0x019A8925,[NoteXpad],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,RegEditX,0x019A89A2,[RegEditX],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Foxit Reader 5.0,0x019A8AE6,[Foxit Reader 5.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,ACDSee 14,0x019A8CEB,[ACDSee 14],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,Camtasia Studio 7.0,0x019A8F11,[Camtasia Studio 7.0],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,Camtasia Studio 8,0x019A91C5,[Camtasia Studio 8],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,CoffeeCup HTML Editor,0x019A945D,[CoffeeCup HTML Editor],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Any Video Converter Ultimate,0x019A95D0,[Any Video Converter Ultimate],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Freemake Video Downloader,0x019A96D9,[Freemake Video Downloader],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Freemake Audio Converter,0x019A9871,[Freemake Audio Converter],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Freemake Video Converter,0x019A9A17,[Freemake Video Converter],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,ConvertXToDVD,0x019A9F29,[ConvertXToDVD],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,VSO Blu-ray Converter Ultimate,0x019AA130,[VSO Blu-ray Converter Ultimate],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,VSO DVD Converter Ultimate,0x019AA1F8,[VSO DVD Converter Ultimate],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,AIMP 3,0x019AA2B4,[AIMP 3],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Corel VideoStudio Pro X4,0x019AA39C,[Corel VideoStudio Pro X4],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Corel VideoStudio Pro X5,0x019AA60F,[Corel VideoStudio Pro X5],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,AlZip,0x019AA882,[AlZip],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,CyberLink PhotoDirector 3,0x019AA936,[CyberLink PhotoDirector 3],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,CyberLink PowerDirector 10,0x019AA9E9,[CyberLink PowerDirector 10],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,CyberLink PowerDirector 12,0x019AAC43,[CyberLink PowerDirector 12],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,CyberLink AudioDirector 4,0x019AAF69,[CyberLink AudioDirector 4],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,DivX player,0x019AB103,[DivX player],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Universal Extractor,0x019AB18C,[Universal Extractor],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,4Sync,0x019AB242,[4Sync],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Copernic,0x019AB2B1,[Copernic],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,DVDFab,0x019AB3DE,[DVDFab],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,InkScape,0x019AB4AC,[InkScape],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Anonymizer,0x019AB587,[Anonymizer],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Gadu-Gadu,0x019AB62F,[Gadu-Gadu],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Foxit Phantom PDF,0x019ABC04,[Foxit Phantom PDF],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3021,PDFCreator,0x019ABDF5,[PDFCreator],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,PDF Architect,0x019AC01C,[PDF Architect],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,MailWasher Pro,0x019AC14E,[MailWasher Pro],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Samsung Kies,0x019AC367,[Samsung Kies],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Connectify Hotspot,0x019AC543,[Connectify Hotspot],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Express Scribe,0x019AC63C,[Express Scribe],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Gom Player,0x019AC6D4,[Gom Player],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Skype for Desktop,0x019AE309,[Skype for Desktop],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Skype Metro App,0x019AE528,[Skype Metro App],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Twitter Metro,0x019AEB79,[Twitter Metro],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Adobe Reader Touch,0x019AEF70,[Adobe Reader Touch],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Bing Search,0x019AF2AE,[Bing Search],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Bing Finance,0x019AF648,[Bing Finance],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Bing Maps,0x019AFBDE,[Bing Maps],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Bing News,0x019AFEAE,[Bing News],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Bing Sports,0x019B037B,[Bing Sports],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Bing Travel,0x019B0729,[Bing Travel],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Sony Vegas Pro 12.0,0x019B0AD4,[Sony Vegas Pro 12.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Directory Opus 10,0x019B0C75,[Directory Opus 10],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,NVIDIA Install Files,0x019B0EA5,[NVIDIA Install Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,CDBurnerXP,0x019B0F68,[CDBurnerXP],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,UltraEdit,0x019B1122,[UltraEdit],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Photodex ProShow Producer,0x019B1257,[Photodex ProShow Producer],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,SketchUp Make 2013,0x019B13E1,[SketchUp Make 2013],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,HandBrake,0x019B14BA,[HandBrake],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,ABBYY FineReader 11.0,0x019B1611,[ABBYY FineReader 11.0],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,The Bat,0x019B183B,[The Bat],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Wondershare Video Converter Ultimate,0x019B18F5,[Wondershare Video Converter Ultimate],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Sublime Text,0x019B1B1B,[Sublime Text],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Picasa 3,0x019B1BE6,[Picasa 3],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Kingsoft Office 2013,0x019B1DD1,[Kingsoft Office 2013],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Facebook Metro,0x019B2242,[Facebook Metro],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Xilisoft Video Converter,0x019B25A6,[Xilisoft Video Converter],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Xilisoft DVD Ripper,0x019B2D57,[Xilisoft DVD Ripper],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,dBpoweramp,0x019B2F92,[dBpoweramp],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,SyncBackFree,0x019B362A,[SyncBackFree],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Wondershare Video Converter Pro,0x019B3711,[Wondershare Video Converter Pro],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Aimersoft Video Converter Ultimate,0x019B39BC,[Aimersoft Video Converter Ultimate],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Stardock WindowBlinds,0x019B3C97,[Stardock WindowBlinds],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Nitro Pro 9,0x019B3D84,[Nitro Pro 9],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Nitro PDF Reader 3,0x019B3F40,[Nitro PDF Reader 3],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3023,VirtualDJ 7,0x019B3FE4,[VirtualDJ 7],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Format Factory 3.3.5,0x019B4078,[Format Factory 3.3.5],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,TeamViewer,0x019B4148,[TeamViewer],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Microsoft OneDrive,0x019B4448,[Microsoft OneDrive],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,VNCViewer 5,0x019B49E4,[VNCViewer 5],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Tag&Rename 3.8,0x019B4AA1,[Tag&Rename 3.8],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3022,Tango,0x019B4B9E,[Tango],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,PhotoScape 3.6.5,0x019B4C28,[PhotoScape 3.6.5],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,BlueStacks,0x019B4CBE,[BlueStacks],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,ManyCam 4.0.109,0x019B4F20,[ManyCam 4.0.109],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,XnView,0x019B50C7,[XnView],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Amazon Music,0x019B5232,[Amazon Music],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Amazon Kindle for PC,0x019B53B3,[Amazon Kindle for PC],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3036,Spotify - Data Cache,0x019B54B5,[Spotify - Data Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3036,Spotify - Music Cache,0x019B5543,[Spotify - Music Cache],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3036,Spotify - Offline songs,0x019B55D2,[Spotify - Offline songs],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3031,Snip & Sketch,0x019B5677,[Snip & Sketch],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3029,Google Chrome - Metrics Temp Files,0x019B593E,[Google Chrome - Metrics Temp Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3034,Brave - Metrics Temp Files,0x019B5AA0,[Brave - Metrics Temp Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3032,CCleaner Secure - Metrics Temp Files,0x019B5CBD,[CCleaner Secure - Metrics Temp Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3038,AVG Secure - Metrics Temp Files,0x019B5D96,[AVG Secure - Metrics Temp Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3037,Avast Secure - Metrics Temp Files,0x019B5E60,[Avast Secure - Metrics Temp Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3033,Vivaldi - Metrics Temp Files,0x019B5F42,[Vivaldi - Metrics Temp Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Activity History Temp Files,0x019B6001,[Activity History Temp Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Photos Temp Files,0x019B611F,[Photos Temp Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Windows Client Temp Files,0x019B630D,[Windows Client Temp Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Apple Install Files,0x019B641E,[Apple Install Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3029,Google Chrome - Install Files,0x019B64B2,[Google Chrome - Install Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Trio Office,0x019B657A,[Trio Office],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3040,iTunes - Cache,0x019B672C,[iTunes - Cache],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3040,iTunes - Logs,0x019B68A8,[iTunes - Logs],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Amazon Prime,0x019B6A29,[Amazon Prime],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3042,WhatsApp - Log,0x019B6DA4,[WhatsApp - Log],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3042,WhatsApp - Storage,0x019B6F35,[WhatsApp - Storage],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3042,WhatsApp - Cache,0x019B73B6,[WhatsApp - Cache],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Disney+,0x019B75A3,[Disney+],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Netflix,0x019B7704,[Netflix],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Microsoft To Do,0x019B78BD,[Microsoft To Do],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Dolby Access,0x019B7AB4,[Dolby Access],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Lively Wallpaper,0x019B7CF6,[Lively Wallpaper],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Sticky Notes,0x019B7FF2,[Sticky Notes],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Telegram,0x019B8238,[Telegram],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Adobe Acrobat Standard DC,0x019B8770,[Adobe Acrobat Standard DC],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Discord,0x019B8912,[Discord],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3041,iCloud - Cache files,0x019B8A1E,[iCloud - Cache files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3041,iCloud - Log Files,0x019B8CF6,[iCloud - Log Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3041,iCloud - Storage Files,0x019B8F64,[iCloud - Storage Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Microsoft Teams,0x019B90E9,[Microsoft Teams],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,McAfee Personal Security AntiVirus,0x019B9412,[McAfee Personal Security AntiVirus],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Real Player 20,0x019B95FB,[Real Player 20],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,AnyDesk,0x019B9923,[AnyDesk],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Norton Install Files,0x019B99B8,[Norton Install Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Pinterest,0x019B9AE4,[Pinterest],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Microsoft Family Safety,0x019B9CB2,[Microsoft Family Safety],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Resso,0x019BA019,[Resso],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Clipchamp - Video Editor (Win10),0x019BA55B,[Clipchamp - Video Editor (Win10)],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Clipchamp - Video Editor,0x019BA8F2,[Clipchamp - Video Editor],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Video Compressor: Resize & Compress Video,0x019BAC81,[Video Compressor: Resize & Compress Video],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Drawboard PDF - Edit and Mark up PDF,0x019BAF60,[Drawboard PDF - Edit and Mark up PDF],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,CapCut,0x019BB459,[CapCut],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Movie Maker,0x019BB620,[Movie Maker],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Douyin,0x019BB87E,[Douyin],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Line,0x019BBA2E,[Line],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,WPS Office - Free Office Suite,0x019BBC35,[WPS Office - Free Office Suite],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Messenger,0x019BC3B3,[Messenger],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,DTS Sound Unbound,0x019BC5CD,[DTS Sound Unbound],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Video Editor Master,0x019BC73D,[Video Editor Master],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Webex,0x019BCA15,[Webex],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,YoutuPlay - Video & Music Stream,0x019BCB2B,[YoutuPlay - Video & Music Stream],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Zoom,0x019BCD06,[Zoom],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3031,Picsart Photo Editor,0x019BCE4A,[Picsart Photo Editor],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Code Compare,0x019BD208,[Code Compare],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Google Drive,0x019BD2DA,[Google Drive],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Corel PaintShop Pro,0x019BD446,[Corel PaintShop Pro],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Corel Log Files,0x019BD969,[Corel Log Files],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,GoodSync,0x019BDBCF,[GoodSync],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,CutePDF,0x019BDD53,[CutePDF],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Xmind,0x019BE0FC,[Xmind],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Plex Media Server,0x019BE340,[Plex Media Server],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,TortoiseGit,0x019BE4AF,[TortoiseGit],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,CyberLink YouCam 10,0x019BE548,[CyberLink YouCam 10],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,VMware Player,0x019BE682,[VMware Player],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Nextcloud Desktop Client,0x019BE771,[Nextcloud Desktop Client],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Plex HTPC,0x019BE85D,[Plex HTPC],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,Viber,0x019BEA2B,[Viber],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,Bandicam,0x019BEC40,[Bandicam],includes/excludes/registryKeys/specialKeys,FileRule,SpecialKey 处理器,需动态验证 Handler
+3024,VNC Viewer 7,0x019BECD3,[VNC Viewer 7],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,TortoiseSVN,0x019BEDFB,[TortoiseSVN],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,VMware Horizon Client,0x019BEE9C,[VMware Horizon Client],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,AdwCleaner,0x019BEFE4,[AdwCleaner],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Calibre,0x019BF090,[Calibre],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Allway Sync,0x019BF227,[Allway Sync],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,AIDA,0x019BF2E0,[AIDA],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3023,BitComet,0x019BF479,[BitComet],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Node.js,0x019BF63D,[Node.js],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3022,BlueJeans,0x019BF739,[BlueJeans],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Box Drive,0x019BF832,[Box Drive],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3021,Box Edit,0x019BFCBD,[Box Edit],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)
+3024,Hotspot Shield,0x019BFDCB,[Hotspot Shield],includes/excludes/registryKeys/specialKeys,FileRule,INI 键值逐项,已确认 (资源内联)

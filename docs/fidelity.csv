@@ -1,0 +1,38 @@
+功能,原 RVA,新位置,对应单测,差分结果,备注
+规则装载,资源 INI/270/271/273（非代码函数）,src/core/rule_loader.cpp,test_rules_load,未执行,规则来自 RT_RCDATA 明文 INI；621+15 条
+INI 解析,未单独定位,src/core/ini.cpp,test_ini_parse,未执行,键名大小写不敏感；Numbered 前缀收集
+FileKey 解析,未单独定位,src/core/rule_loader.cpp:ParseFileKeySpec,test_filekey_parse,未执行,path|mask|RECURSE|REMOVESELF
+环境变量展开,未单独定位,src/core/path_util.cpp:ExpandEnv,test_env_expand,未执行,ExpandEnvironmentStringsW，扫描前展开
+通配匹配,未单独定位,src/core/path_util.cpp:WildcardMatch,test_wildcard,未执行,PathMatchSpecW，大小写不敏感
+文件枚举,未单独定位,src/scanner/file_scanner.cpp:EnumerateDir,无,未执行,FindFirstFileExW + 递归；跳过重解析点
+排除判断,未单独定位,src/scanner/file_scanner.cpp:IsExcluded,无,未执行,ExcludeKeyN 与候选全路径匹配
+保护目录,未单独定位,src/scanner/file_scanner.cpp:IsProtected,无,未执行,保护名单来自 ExcludeKey + 系统关键目录
+删除动作选择,未单独定位,src/cleaner/file_cleaner.cpp:CleanItems,无,未执行,隔离移动/回收站/DeleteFileW/重启删除四条分支
+重启删除,未单独定位,src/cleaner/file_cleaner.cpp:ScheduleDelete,无,未执行,MoveFileExW MOVEFILE_DELAY_UNTIL_REBOOT
+隔离区与 manifest,不适用,src/cleaner/quarantine.cpp,无,未执行,manifest.json + manifest.tsv + SHA-256
+注册表 validator R_SHARED_DLLS,未定位,src/registry/registry_scan.cpp:V_SharedDlls,test_registry_rule_ids,未执行,值名即文件路径，存在性判定
+注册表 validator R_FILE_EXTS,未定位,src/registry/registry_scan.cpp:V_FileExts,无,未执行,扩展名 ProgID 存在性
+注册表 validator R_ACTIVEX,未定位,src/registry/registry_scan.cpp:V_ActiveX,无,未执行,InprocServer32 文件存在性
+注册表 validator R_INTERFACE,未定位,src/registry/registry_scan.cpp:V_Interface,无,未执行,ProxyStubClsid32 指向 CLSID
+注册表 validator R_APP_OPENWITH,未定位,src/registry/registry_scan.cpp:V_AppOpenWith,无,未执行,Applications 打开命令
+注册表 validator R_FONTS,未定位,src/registry/registry_scan.cpp:V_Fonts,无,未执行,字体文件存在性
+注册表 validator R_APP_PATHS,未定位,src/registry/registry_scan.cpp:V_AppPaths,无,未执行,App Paths 默认值
+注册表 validator R_HELP,未定位,src/registry/registry_scan.cpp:V_Help,无,未执行,%SystemRoot%\Help
+注册表 validator R_INSTALLER,未定位,src/registry/registry_scan.cpp:V_Installer,无,未执行,Installer\Folders
+注册表 validator R_OLDSOFTWARE,未定位,src/registry/registry_scan.cpp:V_OldSoftware,无,未执行,Uninstall 子键有效性
+注册表 validator R_RUNSTARTUP,未定位,src/registry/registry_scan.cpp:V_RunStartup,无,未执行,Run/RunOnce 命令路径
+注册表 validator R_STARTMENUORDER,未定位,src/registry/registry_scan.cpp:V_StartMenuOrder,无,未执行,空排序键
+注册表 validator R_MUICACHE,未定位,src/registry/registry_scan.cpp:V_MuiCache,无,未执行,MuiCache 程序存在性
+注册表 validator R_SOUND_EVENTS,未定位,src/registry/registry_scan.cpp:V_SoundEvents,无,未执行,声音方案 WAV 存在性
+注册表 validator R_WINDOWS_SERVICES,未定位,src/registry/registry_scan.cpp:V_WindowsServices,无,未执行,服务 ImagePath
+注册表备份导出,不适用,src/registry/registry_fix.cpp:ExportKeyToRegFile,无,未执行,递归导出 .reg，转义反斜杠与引号
+注册表修复,不适用,src/registry/registry_fix.cpp:DeleteIssueKey,无,未执行,删值/删键/删键树三型
+启动项枚举 Run,未定位,src/startup/startup_scan.cpp:ScanRunKeys,无,未执行,HKCU/HKLM + Wow6432Node
+启动项枚举 启动文件夹,未定位,src/startup/startup_scan.cpp:ScanStartupFolders,无,未执行,CSIDL_STARTUP / COMMON
+启动项枚举 计划任务,未定位,src/startup/startup_scan.cpp:ScanScheduledTasks,无,未执行,%windir%\System32\Tasks 递归 + XML Command
+启动项枚举 右键菜单,未定位,src/startup/startup_scan.cpp:ScanContextMenu,无,未执行,shellex\ContextMenuHandlers
+启动项禁用,不适用,src/startup/startup_scan.cpp:SetStartupEnabled,无,未执行,StartupApproved\Run 二进制标志
+UI,不适用,src/ui/win32_ui.cpp,无,未执行,Win32 列表与按钮
+CLI,不适用,src/cli/main.cpp,无,未执行,analyze/clean/registry/startup/restore
+SpecialKey N_*/F_* 处理器,未定位,src/scan/special_handlers.cpp,test_all_special_keys_known/test_special_key_expansion,未执行,全部键已注册；文件型按真实存储布局展开，动作型在清理阶段执行
+

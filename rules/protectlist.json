@@ -1,0 +1,316 @@
+{
+ "protected": [
+  {
+   "pattern": "FILE|%LocalAppData%\\Microsoft\\Windows\\INetCookies\\deprecated.cookie",
+   "scope": "system",
+   "rule": "Cookies",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%windir%\\PFRO.log",
+   "scope": "system",
+   "rule": "Windows Log Files",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "PATH|%SystemDirectory%\\LogFiles\\|SCM",
+   "scope": "system",
+   "rule": "IIS Log Files",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%UserProfile%\\Downloads|*.exe;*.msi;*.apk;*.jar",
+   "scope": "system",
+   "rule": "Others",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%UserProfile%\\Downloads|*.ZIP;*.7Z;*.RAR;*.TAR;*.PA;*.LZH;*.BH;*.CAB;*.mar;*.sfx",
+   "scope": "system",
+   "rule": "Others",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%UserProfile%\\Downloads|*.JPG;*.JPEG;*.GIF;*.PNG;*.SVG;*.TIF;*.TIFF;*.RAW;*.BMP;*.PSD;*.wmf;*.webp;*ARW;*.CR2;*.JFIF",
+   "scope": "system",
+   "rule": "Others",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%UserProfile%\\Downloads|*.MP4;*.AVI;*.MOV;*.FLV;*.AVCHD;*.M4V;*.MKV;*.3GP;*.M4A;*.MP3;*.WAV;*.WMA;*.AAC;*.FLAC",
+   "scope": "system",
+   "rule": "Others",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%UserProfile%\\Downloads|*.PDF;*.DOC;*.DOCX;*.HTML;*.HTM;*.XLS;*.XLSS;*.TXT;*.PSD;*.AI;*.INDD;*.XLSX;*.CSV;*.PPT;*.PPTX;*.RTF",
+   "scope": "system",
+   "rule": "Others",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Real\\RealPlayer\\WatchFolders\\*scan.out",
+   "scope": "apps",
+   "rule": "Real Player Cloud",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Microsoft\\Office\\Recent\\|Welcome to Word.LNK",
+   "scope": "apps",
+   "rule": "Office 2013",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Microsoft\\Office\\Recent\\|Welcome to Publisher.LNK",
+   "scope": "apps",
+   "rule": "Office 2013",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Microsoft\\Office\\Recent\\|Welcome to OneNote.LNK",
+   "scope": "apps",
+   "rule": "Office 2013",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Microsoft\\Office\\Recent|Welcome to Word.LNK",
+   "scope": "apps",
+   "rule": "Office 2016",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Microsoft\\Office\\Recent|Welcome to Publisher.LNK",
+   "scope": "apps",
+   "rule": "Office 2016",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Microsoft\\Office\\Recent|Welcome to OneNote.LNK",
+   "scope": "apps",
+   "rule": "Office 2016",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Microsoft\\Office\\Recent|Welcome to MS Project.LNK",
+   "scope": "apps",
+   "rule": "Office 2016",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Microsoft\\Office\\Recent|Welcome to Visio.LNK",
+   "scope": "apps",
+   "rule": "Office 2016",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%LocalAppData%\\Microsoft\\Silverlight\\is\\*\\|disabled.dat",
+   "scope": "apps",
+   "rule": "Microsoft Silverlight",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%LocalLowAppData%\\Microsoft\\Silverlight\\is\\*\\|disabled.dat",
+   "scope": "apps",
+   "rule": "Microsoft Silverlight",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "REG|HKCU\\Software\\Microsoft\\Terminal Server Client\\Default\\AddIns",
+   "scope": "apps",
+   "rule": "Remote Desktop",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\java\\webview\\.lock",
+   "scope": "apps",
+   "rule": "Java",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\AVAST Software\\Avast\\Cache\\Cookies",
+   "scope": "apps",
+   "rule": "Avast! Antivirus",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\AVAST Software\\Avast\\Cache\\Cookies-journal",
+   "scope": "apps",
+   "rule": "Avast! Antivirus",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%SystemDrive%\\Sandbox\\%UserName%\\DONT-USE.TXT",
+   "scope": "apps",
+   "rule": "Sandboxie",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%SystemDrive%\\Sandbox\\%UserName%\\desktop.ini",
+   "scope": "apps",
+   "rule": "Sandboxie",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Corel\\Messages|*.policy",
+   "scope": "apps",
+   "rule": "Corel VideoStudio Pro X4",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Firetrust\\MailWasher\\cache|*mwp_exw.dat;*mwp_conv.dat;*mwp_inw.dat;*mwp_pmap.dat;*MWP.db3",
+   "scope": "apps",
+   "rule": "MailWasher Pro",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "%CommonAppData%\\Connectify\\logs|deamon.log",
+   "scope": "apps",
+   "rule": "Connectify Hotspot",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%LocalAppData%\\Packages\\*Twitter_*\\AC\\Microsoft\\CryptnetUrlCache\\Content\\|Twitter-SyncNow.db",
+   "scope": "apps",
+   "rule": "Twitter Metro",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%LocalAppData%\\Packages\\Microsoft.BingSports_*\\LocalState\\Cache|_sessionState2.xml",
+   "scope": "apps",
+   "rule": "Bing Sports",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%CommonAppData%\\BlueStacks\\logs\\core.log",
+   "scope": "apps",
+   "rule": "BlueStacks",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%CommonAppData%\\BlueStacks\\logs\\BlueStacksUpdater.log",
+   "scope": "apps",
+   "rule": "BlueStacks",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%CommonAppData%\\BlueStacks\\logs\\BlueStacksUsers.log",
+   "scope": "apps",
+   "rule": "BlueStacks",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\WhatsApp\\Local Storage\\leveldb\\*.ldb",
+   "scope": "apps",
+   "rule": "WhatsApp - Storage",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%LocalAppData%\\Packages\\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\\LocalCache\\Roaming\\WhatsApp\\Local Storage\\leveldb\\*.ldb",
+   "scope": "apps",
+   "rule": "WhatsApp - Storage",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\WhatsApp\\Local Storage\\leveldb\\*.log",
+   "scope": "apps",
+   "rule": "WhatsApp - Storage",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%LocalAppData%\\Packages\\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\\LocalCache\\Roaming\\WhatsApp\\Local Storage\\leveldb\\*.log",
+   "scope": "apps",
+   "rule": "WhatsApp - Storage",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Telegram Desktop\\tdata\\D877F783D5D3EF8C\\configs",
+   "scope": "apps",
+   "rule": "Telegram",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%AppData%\\Telegram Desktop\\tdata\\D877F783D5D3EF8C\\maps",
+   "scope": "apps",
+   "rule": "Telegram",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%LocalAppData%\\Packages\\TelegramMessengerLLP.TelegramDesktop_t4vj0pshhgkwm\\LocalCache\\Roaming\\Telegram Desktop UWP\\tdata\\D877F783D5D3EF8C\\configs",
+   "scope": "apps",
+   "rule": "Telegram",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%LocalAppData%\\Packages\\TelegramMessengerLLP.TelegramDesktop_t4vj0pshhgkwm\\LocalCache\\Roaming\\Telegram Desktop UWP\\tdata\\D877F783D5D3EF8C\\maps",
+   "scope": "apps",
+   "rule": "Telegram",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%CommonAppData%\\Corel\\Messages\\*\\EN\\MessageCache*\\Workflow|container.htm",
+   "scope": "apps",
+   "rule": "Corel Log Files",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "PATH|%CommonAppData%\\Corel\\Messages\\*\\EN\\MessageCache*\\Workflow\\ui\\|*.*",
+   "scope": "apps",
+   "rule": "Corel Log Files",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "PATH|%AppData%\\Corel\\Messages\\*\\en\\MessageCache*\\Workflow\\ui\\|*.*",
+   "scope": "apps",
+   "rule": "Corel Log Files",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "FILE|%LocalAppData%\\Packages\\23AC1F29.AIDA_cy05fw7svpsga\\AC\\INetCache|*.dat",
+   "scope": "apps",
+   "rule": "AIDA",
+   "source": "exclude-rule"
+  },
+  {
+   "pattern": "%SystemRoot%",
+   "scope": "system",
+   "rule": "*",
+   "source": "system-critical"
+  },
+  {
+   "pattern": "%SystemRoot%\\System32",
+   "scope": "system",
+   "rule": "*",
+   "source": "system-critical"
+  },
+  {
+   "pattern": "%SystemRoot%\\SysWOW64",
+   "scope": "system",
+   "rule": "*",
+   "source": "system-critical"
+  },
+  {
+   "pattern": "%SystemRoot%\\WinSxS",
+   "scope": "system",
+   "rule": "*",
+   "source": "system-critical"
+  },
+  {
+   "pattern": "%ProgramFiles%",
+   "scope": "system",
+   "rule": "*",
+   "source": "system-critical"
+  },
+  {
+   "pattern": "%ProgramFiles(x86)%",
+   "scope": "system",
+   "rule": "*",
+   "source": "system-critical"
+  },
+  {
+   "pattern": "%SystemDrive%\\System Volume Information",
+   "scope": "system",
+   "rule": "*",
+   "source": "system-critical"
+  }
+ ]
+}

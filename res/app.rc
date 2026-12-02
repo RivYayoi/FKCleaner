@@ -1,0 +1,37 @@
+#pragma code_page(65001)
+#include <windows.h>
+
+#define IDI_APPICON 101
+
+IDI_APPICON ICON "app.ico"
+
+/* 视觉样式依赖：comctl32 v6，配合 InitCommonControlsEx 生效 */
+1 RT_MANIFEST "app.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 0,1,0,0
+ PRODUCTVERSION 0,1,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName", "FKCleaner"
+            VALUE "FileDescription", "FKCleaner 6.13 规则引擎复刻"
+            VALUE "FileVersion", "0.1.0.0"
+            VALUE "InternalName", "FKCleaner"
+            VALUE "OriginalFilename", "FKCleaner.exe"
+            VALUE "ProductName", "FKCleaner"
+            VALUE "ProductVersion", "0.1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
